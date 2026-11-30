@@ -1,0 +1,30 @@
+## Hi, I'm Maksim 👋
+
+Software engineer in Kfar Saba, Israel, building enterprise SaaS products end to end —
+from the data and integrations behind a feature to what the customer sees and uses.
+
+On GitHub I work in the open on **generative UI** and **tooling for AI coding agents**.
+
+### Projects
+
+| Project | What it is |
+|---|---|
+| [**ngx-json-render**](https://github.com/shteynu/ngx-json-render) | Generative UI for Angular: streams AI-generated JSON specs into real Angular components with signals. Works with AG-UI / CopilotKit agents, MCP Apps and the Vercel AI SDK. [npm](https://www.npmjs.com/package/ngx-json-render) · [live demo](https://shteynu.github.io/ngx-json-render/) |
+| [**render-policy**](https://github.com/shteynu/render-policy) | Safe rendering of agent-written Markdown/HTML: a policy engine for image hosts, URLs, streaming and Trusted Types, with Angular, React and A2UI adapters and an ESLint plugin. [npm](https://www.npmjs.com/package/@render-policy/core) · [live demo](https://shteynu.github.io/render-policy/) |
+| [**shalomut-map-demo**](https://github.com/shteynu/shalomut-map-demo) | Hebrew RTL platform for school-staff wellbeing surveys: Next.js + PostgreSQL core and a FastAPI AI-insights service over MCP. [live demo](https://shalomut-map-demo.vercel.app) |
+| [**ai-history-sync**](https://github.com/shteynu/ai-history-sync) | One searchable history for Claude Code, Google Antigravity and OpenAI Codex: an MCP server, plugins for Claude and Codex, and backups. |
+| [**agent-skills**](https://github.com/shteynu/agent-skills) | Reusable, client-neutral Agent Skills for coding agents: task continuity and verification-evidence discipline. |
+
+### Contributions merged upstream
+
+- [angular/components#33951](https://github.com/angular/components/pull/33951) — fix(material/datepicker): update the parse error with signal forms when the value stays null
+- [JetBrains/websandbox#54](https://github.com/JetBrains/websandbox/pull/54) — ship an ES module build alongside the UMD bundle
+- [cisco-ai-defense/mcp-scanner#279](https://github.com/cisco-ai-defense/mcp-scanner/pull/279) — fix(static): ignore MIME parameters in the resource allowlist
+- [davepoon/buildwithclaude#410](https://github.com/davepoon/buildwithclaude/pull/410), [#411](https://github.com/davepoon/buildwithclaude/pull/411) — ngx-json-render and render-policy plugins for Claude Code
+- Listed in [PatrickJS/awesome-angular](https://github.com/PatrickJS/awesome-angular/pull/2466), [DaanDeSmedt/awesome-angular](https://github.com/DaanDeSmedt/awesome-angular/pull/11) and [awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers/pull/1533)
+
+### Languages
+
+Hebrew · English · Russian
+
+[LinkedIn](https://www.linkedin.com/in/maksim-berenshteyn/)
