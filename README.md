@@ -3,9 +3,13 @@
 Software engineer in Kfar Saba, Israel, building enterprise SaaS products end to end —
 from the data and integrations behind a feature to what the customer sees and uses.
 
-I'm exploring engineering strategies for the new era of programming with AI:
-**guardrails-driven**, **plan-driven** and **spec-driven development** — how to keep AI-written
-code correct, reviewable and safe. The projects below are where I try these ideas in practice.
+I'm exploring the new era of programming with AI from two sides:
+
+- **How software gets built** — guardrails-driven, plan-driven and spec-driven development:
+  keeping AI-written code correct, reviewable and safe.
+- **How AI works inside products** — context engineering, tooling and MCP servers, RAG and evals.
+
+The projects below are where I try these ideas in practice.
 
 ### Projects
 
