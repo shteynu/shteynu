@@ -3,7 +3,9 @@
 Software engineer in Kfar Saba, Israel, building enterprise SaaS products end to end —
 from the data and integrations behind a feature to what the customer sees and uses.
 
-On GitHub I work in the open on **generative UI** and **tooling for AI coding agents**.
+I'm exploring engineering strategies for the new era of programming with AI:
+**guardrails-driven**, **plan-driven** and **spec-driven development** — how to keep AI-written
+code correct, reviewable and safe. The projects below are where I try these ideas in practice.
 
 ### Projects
 
