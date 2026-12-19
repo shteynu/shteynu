@@ -19,7 +19,7 @@ The projects below are where I try these ideas in practice.
 | [**render-policy**](https://github.com/shteynu/render-policy) | Safe rendering of agent-written Markdown/HTML: a policy engine for image hosts, URLs, streaming and Trusted Types, with Angular, React and A2UI adapters and an ESLint plugin. [npm](https://www.npmjs.com/package/@render-policy/core) · [live demo](https://shteynu.github.io/render-policy/) |
 | [**shalomut-map-demo**](https://github.com/shteynu/shalomut-map-demo) | Hebrew RTL platform for school-staff wellbeing surveys: Next.js + PostgreSQL core and a FastAPI AI-insights service over MCP. [live demo](https://shalomut-map-demo.vercel.app) |
 | [**ai-history-sync**](https://github.com/shteynu/ai-history-sync) | One searchable history for Claude Code, Google Antigravity and OpenAI Codex: an MCP server, plugins for Claude and Codex, and backups. |
-| [**agent-skills**](https://github.com/shteynu/agent-skills) | Reusable, client-neutral Agent Skills for coding agents: task continuity and verification-evidence discipline. |
+| [**agent-skills**](https://github.com/shteynu/agent-skills) | Reusable, client-neutral Agent Skills and a skill factory for coding agents: a layered, mutation-tested skill tree for authoring, evaluating and running multi-agent development workflows, with task continuity and verification-evidence discipline. |
 
 ### Contributions merged upstream
 
