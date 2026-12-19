@@ -23,11 +23,10 @@ The projects below are where I try these ideas in practice.
 
 ### Contributions merged upstream
 
-- [angular/components#33951](https://github.com/angular/components/pull/33951) — fix(material/datepicker): update the parse error with signal forms when the value stays null
 - [JetBrains/websandbox#54](https://github.com/JetBrains/websandbox/pull/54) — ship an ES module build alongside the UMD bundle
 - [cisco-ai-defense/mcp-scanner#279](https://github.com/cisco-ai-defense/mcp-scanner/pull/279) — fix(static): ignore MIME parameters in the resource allowlist
 - [davepoon/buildwithclaude#410](https://github.com/davepoon/buildwithclaude/pull/410), [#411](https://github.com/davepoon/buildwithclaude/pull/411) — ngx-json-render and render-policy plugins for Claude Code
-- Listed in [PatrickJS/awesome-angular](https://github.com/PatrickJS/awesome-angular/pull/2466), [DaanDeSmedt/awesome-angular](https://github.com/DaanDeSmedt/awesome-angular/pull/11) and [awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers/pull/1533)
+- Listed in [awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers/pull/1533)
 
 ### Languages
 
